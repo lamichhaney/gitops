@@ -44,7 +44,7 @@ later, managed by ArgoCD as usual.
 
 `apps/bootstrap/` is the one exception: it's an app-of-apps grouping the 3 Istio pieces (`istio-base`/`istiod`/`istio-ingressgateway`) that must stay ordered relative to each other (see below). Every other component, including `ingress`, `kuberay-operator`, `random-forest`, and `logistic-regression`, is just a standalone folder under `apps/<name>/` (or nested under `apps/kuberay/<name>/` for organization, still fully standalone) that you install explicitly. Nothing is installed by default; you always choose what to bring up.
 
-Access the ArgoCD UI at `http://argocd.localhost:9999` (`admin` / initial password):
+Access the ArgoCD UI at `http://argocd.localhost:8080` (`admin` / initial password):
 ```bash
 kubectl -n argocd get secret argocd-initial-admin-secret \
   -o jsonpath='{.data.password}' | base64 -d
