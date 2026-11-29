@@ -78,4 +78,4 @@ argo-cd:
 
 istio:
   enabled: true
-  host: argocd.localhost
+  host: argocd.zyadav.com
